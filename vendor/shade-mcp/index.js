@@ -20999,7 +20999,9 @@ async function renderEffectFrame(session, effectId, options = {}) {
                   width = px.width;
                   height = px.height;
                   const raw = px.data instanceof Float32Array ? Uint8Array.from(px.data, (v) => Math.round(Math.max(0, Math.min(1, v)) * 255)) : new Uint8Array(px.data);
-                  if (gl) {
+                  const order = backend.readbackOrder;
+                  const flip = order === "top-down" ? false : order === "bottom-up" ? true : !gl;
+                  if (!flip) {
                     pixels2 = raw;
                   } else {
                     pixels2 = new Uint8Array(width * height * 4);
@@ -22506,7 +22508,9 @@ async function captureSurface(session, seed2, frames2) {
     }
     if (!px) return null;
     let data2 = px.data;
-    if (!b.gl) {
+    const order = b.readbackOrder;
+    const flip = order === "top-down" ? false : order === "bottom-up" ? true : !b.gl;
+    if (flip) {
       const flipped = new Uint8Array(px.width * px.height * 4);
       const rowBytes = px.width * 4;
       for (let y = 0; y < px.height; y++) {
@@ -22868,8 +22872,10 @@ async function runDslProgram(session, dsl2, options = {}) {
                 }
                 const readback = raw.data instanceof Float32Array ? Uint8Array.from(raw.data, (value) => Math.round(Math.max(0, Math.min(1, value)) * 255)) : raw.data;
                 if (!(readback instanceof Uint8Array)) throw new Error(`Unsupported pixel type for surface ${surface}`);
+                const order = pipeline.backend?.readbackOrder;
+                const flip = order === "top-down" ? false : order === "bottom-up" ? true : !pipeline.backend?.gl;
                 let pixels = readback;
-                if (!pipeline.backend?.gl) {
+                if (flip) {
                   pixels = new Uint8Array(readback.length);
                   const rowBytes = raw.width * 4;
                   for (let y2 = 0; y2 < raw.height; y2++) {
@@ -45508,7 +45514,7 @@ function registerGenerateManifest(server2) {
 }
 
 // src/version.ts
-var VERSION = "0.7.2";
+var VERSION = "0.7.3";
 
 // src/server.ts
 function createShadeServer() {
