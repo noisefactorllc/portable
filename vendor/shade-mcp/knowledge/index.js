@@ -17622,7 +17622,7 @@ Included symbols: ${JSON.stringify(allIds)}
 // src/knowledge/shader-craft/provenance.json
 var provenance_default = {
   name: "shader-craft",
-  description: "Shader-craft knowledge for Noisemaker effects, adapted from the shader-art-coding skill. Compare each file blob with a newer upstream commit to find what changed, then bring the change into the adapted copy by hand.",
+  description: "The base revision identifies the paired shader library, examples and original references. Guidance lists the additional sources used to update the authoring workflows and references. Compare file blobs within each repository before adapting a newer revision.",
   upstream: {
     repository: "gokayfem/shader-skills",
     host: "github.com",
@@ -17631,6 +17631,24 @@ var provenance_default = {
     license: "MIT",
     copyright: "Copyright (c) 2026 gokayfem"
   },
+  guidance: {
+    skills: {
+      repository: "gokayfem/shader-skills",
+      host: "github.com",
+      commit: "c6b9cbd0deab5a3ccc1bdc62285e6c07d9669e60",
+      date: "2026-12-13T17:18:48Z",
+      license: "MIT",
+      copyright: "Copyright (c) 2026 gokayfem"
+    },
+    studies: {
+      repository: "gokayfem/glsl-studies",
+      host: "github.com",
+      commit: "1dd7db63d48a661fd8d94471dfb5574ec6803c52",
+      date: "2026-12-13T17:18:50Z",
+      license: "MIT",
+      copyright: "Copyright (c) 2026 G\xF6kay Aydo\u011Fan"
+    }
+  },
   adaptation: {
     target: "Noisemaker effects (definition plus GLSL and WGSL programs)",
     adapted: "2026-10-20"
@@ -17638,7 +17656,8 @@ var provenance_default = {
   files: [
     {
       path: "skills/shader-art-coding/SKILL.md",
-      blob: "24914feb912c99350e78c9814756a2f52cd2a0b3",
+      revision: "skills",
+      blob: "63295e8f846d519d00c2ba40e1623d89aa8375ce",
       adaptedAs: [
         "shader-craft-workflow",
         "SHADER_CRAFT_WORKFLOW"
@@ -17722,7 +17741,8 @@ var provenance_default = {
     },
     {
       path: "skills/shader-art-coding/references/rendering-pipeline.md",
-      blob: "7e2a07631553417e4088c383a00e8463a66fdf66",
+      revision: "skills",
+      blob: "15b82ad36908501dfd6fd3920bb3c2de11397acd",
       adaptedAs: [
         "shader-craft-rendering-pipeline"
       ]
@@ -17736,14 +17756,16 @@ var provenance_default = {
     },
     {
       path: "skills/shader-art-coding/references/shader-workflow.md",
-      blob: "ce048c5778a5b908fe13df197f0a7cda8020bb18",
+      revision: "skills",
+      blob: "d22b221543cc6f14b505f0e4ed699cae7bc5b83b",
       adaptedAs: [
         "shader-craft-shader-workflow"
       ]
     },
     {
       path: "skills/shader-art-coding/references/subject-routing.md",
-      blob: "de0aefcbd7d0ad0efd8fb2f91bbe02b596544911",
+      revision: "skills",
+      blob: "7f814e7ee458ef3219c859f9b6b7317e96f0f7c7",
       adaptedAs: [
         "shader-craft-subject-routing"
       ]
@@ -17924,7 +17946,8 @@ var provenance_default = {
     },
     {
       path: "prompts/video-to-shader-prompt.md",
-      blob: "3ce101fddc9aa4c8f00453cd1f98026ceee44dc5",
+      revision: "skills",
+      blob: "8c3f9d76b9dbee6f9d16a09581c0a5061b1ec1c4",
       adaptedAs: [
         "shader-craft-video-to-effect",
         "SHADER_CRAFT_VIDEO_TO_EFFECT"
@@ -18042,6 +18065,271 @@ var provenance_default = {
         "SHADER_CRAFT_EXAMPLES",
         "getShaderCraftExample"
       ]
+    },
+    {
+      path: "prompts/shader-task.md",
+      revision: "skills",
+      blob: "9a601d7f04010aa8f8cdac49feeb46950204dc45",
+      adaptedAs: [
+        "shader-craft-workflow"
+      ]
+    },
+    {
+      path: "prompts/visual-review.md",
+      revision: "skills",
+      blob: "3c70c6f727d5a9063b1bbff02cc76dfc2d3d0a75",
+      adaptedAs: [
+        "shader-craft-shader-workflow"
+      ]
+    },
+    {
+      path: "prompts/optimize-shader.md",
+      revision: "skills",
+      blob: "20a37872426ef6331ecb6f8a7f94315b022a0cba",
+      adaptedAs: [
+        "shader-craft-frame-budgets"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/references/example-selection.md",
+      revision: "skills",
+      blob: "e2b146481cbac9a033b6c6fb3d8b697b0b14c801",
+      adaptedAs: [
+        "shader-craft-example-selection"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/references/research-studies.md",
+      revision: "skills",
+      blob: "1c5509d07cfd3516a512f8de0d83cd61eaad8303",
+      adaptedAs: [
+        "shader-craft-research-studies"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/references/world-rendering.md",
+      revision: "skills",
+      blob: "0f7a5eb56abf553694e2eb229a192227a663f65f",
+      adaptedAs: [
+        "shader-craft-world-rendering"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/references/vegetation-habitats.md",
+      revision: "skills",
+      blob: "8fd4573574e8e6f4ead8d1ccf4cc55e3f990e539",
+      adaptedAs: [
+        "shader-craft-vegetation-habitats"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/references/forest-lod-temporal.md",
+      revision: "skills",
+      blob: "ecdde3471d1dc2e7474f8571746b3122dd7d96a6",
+      adaptedAs: [
+        "shader-craft-forest-lod-temporal"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/references/material-sampling.md",
+      revision: "skills",
+      blob: "14136e4d06545e91aeb81c64db481d3767891170",
+      adaptedAs: [
+        "shader-craft-material-sampling"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/references/frame-budgets.md",
+      revision: "skills",
+      blob: "1c7a23021f79c1c621ff17f88b719c9881ba97f0",
+      adaptedAs: [
+        "shader-craft-frame-budgets"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/glsl/camera.glsl",
+      revision: "skills",
+      blob: "c15b61fd4666ac3f330ac790c048afdfcd81a07f",
+      adaptedAs: [
+        "shader-craft-forest-lod-temporal"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/glsl/foliage.glsl",
+      revision: "skills",
+      blob: "efa4c6aefefee00bd81cd1f143b77924357d619d",
+      adaptedAs: [
+        "shader-craft-vegetation-habitats"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/glsl/intersect.glsl",
+      revision: "skills",
+      blob: "ff3d877217cc20f09ea5db595104aba5363e5fcc",
+      adaptedAs: [
+        "shader-craft-rendering-pipeline"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/glsl/noise.glsl",
+      revision: "skills",
+      blob: "7f7e87094910afd7dd0cddde3c736fb046b8f951",
+      adaptedAs: [
+        "shader-craft-rendering-pipeline"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/glsl/relativity.glsl",
+      revision: "skills",
+      blob: "e63b4c6c2e1dd5f67bee1847caf05f1e10b2783c",
+      adaptedAs: [
+        "shader-craft-research-studies"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/glsl/splat.glsl",
+      revision: "skills",
+      blob: "88d438f80071d51e6810c0951ea54ba2cd6e8aa1",
+      adaptedAs: [
+        "shader-craft-research-studies"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/glsl/temporal.glsl",
+      revision: "skills",
+      blob: "1c17cd206dfbc1fab4768a9570d33d9c2ec9d0fd",
+      adaptedAs: [
+        "shader-craft-forest-lod-temporal"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/glsl/transfer.glsl",
+      revision: "skills",
+      blob: "f1d53ee932ce554a41f9fd618878ee5451216c7d",
+      adaptedAs: [
+        "shader-craft-world-rendering"
+      ]
+    },
+    {
+      path: "skills/shader-art-coding/glsl/volume.glsl",
+      revision: "skills",
+      blob: "437974601d33f20b623a7e021e72221dab5551e6",
+      adaptedAs: [
+        "shader-craft-rendering-pipeline"
+      ]
+    },
+    {
+      path: "CREDITS.md",
+      revision: "skills",
+      blob: "3cda33f61509099ca7220ac64d2679cd6ce7d997",
+      adaptedAs: [
+        "shader-craft-example-selection",
+        "shader-craft-research-studies",
+        "shader-craft-world-rendering",
+        "shader-craft-material-sampling",
+        "shader-craft-vegetation-habitats",
+        "shader-craft-forest-lod-temporal",
+        "shader-craft-frame-budgets"
+      ]
+    },
+    {
+      path: "README.md",
+      revision: "studies",
+      blob: "5c51038655583386cf1332ed236ac8d97b949f09",
+      adaptedAs: [
+        "shader-craft-workflow",
+        "shader-craft-example-selection",
+        "shader-craft-video-to-effect"
+      ]
+    },
+    {
+      path: "tools/studies.py",
+      revision: "studies",
+      blob: "643ee1e221ac520a80b6d80d38c82ef0c67822f2",
+      adaptedAs: [
+        "shader-craft-example-selection"
+      ]
+    },
+    {
+      path: "coupled/lib/11_a_pond_after_rain.glsl",
+      revision: "studies",
+      blob: "3e4e1207e0a3f42b8114bdd790237c83f12c157c",
+      adaptedAs: [
+        "shader-craft-example-selection"
+      ]
+    },
+    {
+      path: "common/wind.glsl",
+      revision: "studies",
+      blob: "f60e7444ffd3a4d961904c2b9bc2bdf80bf5dd89",
+      adaptedAs: [
+        "shader-craft-vegetation-habitats"
+      ]
+    },
+    {
+      path: "terrain/lib/63_ria_drowned_valleys.glsl",
+      revision: "studies",
+      blob: "278d25c1c17ecce8abf4a5c1e48726bec1fb4f40",
+      adaptedAs: [
+        "shader-craft-example-selection"
+      ]
+    },
+    {
+      path: "terrain/lib/67_desert_pavement_wadi.glsl",
+      revision: "studies",
+      blob: "05357abf22f1ce0041580c053eb7faa6a583432c",
+      adaptedAs: [
+        "shader-craft-example-selection"
+      ]
+    },
+    {
+      path: "volumes/animated/23_range_gated_fog.glsl",
+      revision: "studies",
+      blob: "5a2f0177a03163fa230024f5b6ae5bfe95d0a625",
+      adaptedAs: [
+        "shader-craft-example-selection"
+      ]
+    },
+    {
+      path: "showcases/sdf2d/fn-121-jfaStep2D-buffer-a.glsl",
+      revision: "studies",
+      blob: "bf2d4f7c3ae98927e608cad40bf5f6d70e68f038",
+      adaptedAs: [
+        "shader-craft-example-selection"
+      ]
+    },
+    {
+      path: "showcases/sdf2d/fn-121-jfaStep2D.glsl",
+      revision: "studies",
+      blob: "9a430e5b8074a7743f8371e6ca3897c58034de02",
+      adaptedAs: [
+        "shader-craft-example-selection"
+      ]
+    },
+    {
+      path: "credit.md",
+      revision: "studies",
+      blob: "a7c8b1f42998104835bacc8f682f8a4d148811b5",
+      adaptedAs: [
+        "shader-craft-example-selection"
+      ]
+    },
+    {
+      path: "THIRD_PARTY_NOTICES.md",
+      revision: "studies",
+      blob: "b86568af686887e4f5205fc120f8ffb486edc85a",
+      adaptedAs: [
+        "shader-craft-example-selection"
+      ]
+    },
+    {
+      path: "LICENSE",
+      revision: "studies",
+      blob: "89916c719ec72950431815826e03649c6a2b0ffe",
+      adaptedAs: [
+        "SHADER_CRAFT_LICENSE",
+        "shader-craft-example-selection"
+      ]
     }
   ]
 };
@@ -18050,7 +18338,7 @@ var provenance_default = {
 var SHADER_CRAFT_PROVENANCE = provenance_default;
 
 // src/knowledge/shader-craft/license.ts
-var SHADER_CRAFT_LICENSE = `MIT License
+var SHADER_SKILLS_LICENSE = `MIT License
 
 Copyright (c) 2026 gokayfem
 
@@ -18072,6 +18360,29 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 `;
+var GLSL_STUDIES_LICENSE = `MIT License
+
+Copyright (c) 2026 G\xF6kay Aydo\u011Fan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+`;
+var SHADER_CRAFT_LICENSE = SHADER_SKILLS_LICENSE + "\n" + GLSL_STUDIES_LICENSE;
 
 // src/knowledge/shader-craft/examples.ts
 var programs = {
@@ -18190,20 +18501,24 @@ can produce it, build it in inspectable stages, and verify each stage with a deb
 
 ## Workflow
 
-1. **Target.** State the image: subject, camera and framing, dominant forms, materials, light, motion, and what
-   changes over one loop.
-2. **Route.** Pick the rendering model and starting structure from the subject routing reference
-   (\`shader-craft-subject-routing\`): 2D distance fields (posters, icons, patterns), SDF raymarching (objects,
-   characters), heightfield marching (landscapes), volume integration (clouds, smoke, fire). Decide the passes: one
-   program, or several passes with internal textures for blurs, state and feedback.
-3. **Assemble from the library.** Find building blocks in the shader-craft library index references
-   (\`shader-craft-library-*\`) and call them by name. Do not paste or re-derive library code; it is tested.
-4. **First image fast.** Coordinates, background, one primitive, one light. Then add the debug views.
-5. **Refine in order:** proportions, composition, material separation, lighting, atmosphere, color, antialiasing,
-   performance.
-6. **Bundle and check.** \`bundleShader\` inlines exactly the library functions each program uses, in GLSL and WGSL.
-   \`checkShader\` lints the bundled programs. Fix every error, render both backends (\`setBackend\`), remove the
-   agent-only controls, then deliver the effect.
+1. Establish the target and the host. For a repair, reproduce the fault at the original camera, inputs and
+   quality. Preserve public arguments, texture bindings and defaults. For a new subject, identify the forms,
+   lighting, movement and contact that must survive the shot. Set a budget if the brief specifies one.
+2. Find the closest preview in GLSL Studies and read the linked source. See \`shader-craft-example-selection\` for
+   collection paths, clock conversion and offline examples. Trace a helper from its caller to its definition.
+   Verify which debug branches exist. Record the source, revision, dependencies and notices for reused code.
+3. Choose a representation by what changes in the view. Layer masks for graphics, trace solids for parallax,
+   march a heightfield for terrain or integrate a bounded density for clouds. Check the actual pass graph for
+   anything that retains history. A gallery comparison can replace that graph with an analytic approximation.
+4. Query \`searchShaderLibrary\` for both signatures. Use \`getShaderCraftExample\` from the installed knowledge
+   module for a paired starting point. An upstream name alone does not make a helper available. For missing
+   math write the GLSL and WGSL together and compare intermediate values before shading.
+5. Inspect a baseline at delivery size. Test silhouette and contact with flat IDs, then motion, material and
+   lighting. Fix the largest visible error and compare the same view plus another time or angle. Inspect moving
+   edges, reversals, resets and the seam. See \`shader-craft-frame-budgets\` for profiling.
+6. Run \`bundleShader\` and then \`checkShader\` on each language separately. Compile every variant on its backend.
+   Verify \`state.backend\` after \`setBackend\`. Compare displayed frames at matched settings and times, including
+   an asymmetric frame. Remove debug controls, then check the final pair again.
 
 ## Conventions
 
@@ -18217,7 +18532,12 @@ can produce it, build it in inspectable stages, and verify each stage with a deb
   default) and the effect cannot read it. Drive motion with whole cycles per loop: \`sin(TAU * k * time)\` with
   integer k, and sample noise on a circle in time (\`vec2(cos(TAU * time), sin(TAU * time)) * radius\`). Every
   time-driven value must be equal at time 0 and time 1. \`frame\` counts frames, never wraps, and does not loop.
-  Feedback and state textures carry earlier frames, so their output depends on history, not on time alone.
+  Match velocity as well as position across the seam. \`renderAt\` samples a phase with zero elapsed simulation
+  time. For feedback, compare the same sequence of steps from identical reset and warm-up conditions.
+- **Pass graph.** For each texture identify its writer, consumers, dimensions, RGBA format, filtering and whether
+  it holds this step or the last. Use \`type: "compute"\` for state updates, simulations and multiple outputs.
+  WebGL2 executes the corresponding GLSL as a render pass. Preserve the WGSL update order, precision and
+  boundary rules. Keep previous and next state separate. Inspect the first frame after a reset or resize.
 - **Art controls are globals:** every value a person should tune becomes a global. Use \`uniform:\` for values that
   move live and \`define:\` for choices that remove code (a \`define\` global compiles another program when it changes).
   Append new globals at the end, declare every uniform a program reads, and never name a global after an engine
@@ -18249,10 +18569,12 @@ can produce it, build it in inspectable stages, and verify each stage with a deb
 - Write float literals: \`2.0 * PI\`, \`clamp(x, 0.0, 1.0)\`. WGSL does not convert between integer and float types
   either.
 - No \`fract(sin(...) * 43758.5453)\` hashes. Use \`hash12\` / \`hash22\` / \`hash33\` (integer PCG) from the shader-craft
-  library. Replace them even when porting with "keep the look": the sine hash's exact pattern already differs
-  between GPUs, and a PCG hash on the same integer cell ids gives the noise the same look. \`checkShader\` reports a
-  sine hash as an error.
-- Guard NaN sources: \`atan(0, 0)\`, \`pow\` of negatives, \`sqrt\` of negatives, \`normalize(vec3(0))\`.
+  library. Hashing the same integer cells can change which features appear. Check the distribution and contrast.
+- Keep \`smoothstep\` edges increasing. For a falloff use \`1.0 - smoothstep(lo, hi, x)\` with \`lo < hi\`.
+  Guard zero-length vectors, two-argument arctangent at the origin, negative square roots and fractional powers.
+  Both arguments of WGSL \`select\` are evaluated. Branch before an unsafe operation or make both operands safe.
+- For positive periods use \`x - period * floor(x / period)\` for GLSL floating-point modulo in WGSL. The
+  remainder operator differs for negative offsets. Convert output parameters into a WGSL return value or struct.
 - Keep \`dFdx\` / \`fwidth\` (WGSL \`dpdx\` / \`fwidth\`) out of non-uniform branches and loops, or use an explicit pixel
   size. WGSL rejects a derivative in non-uniform control flow when it compiles.
 - Never hardwire \`o0\` to \`o7\` in a definition, and never name a global after an engine uniform.
@@ -18265,6 +18587,13 @@ document; never load every reference at once.
 | Document | Read when |
 |---|---|
 | \`shader-craft-subject-routing\` | starting from a subject ("a jellyfish", "mountains"); maps formal names to subjects |
+| \`shader-craft-example-selection\` | GLSL Studies sources, clocks, assembly, coupled action and feedback |
+| \`shader-craft-research-studies\` | optical paths, lensing, reaction diffusion, shallow water, mesh SDFs and splats |
+| \`shader-craft-world-rendering\` | underwater layers, light transport and relighting |
+| \`shader-craft-material-sampling\` | stochastic grain, authored masks and relief |
+| \`shader-craft-vegetation-habitats\` | moisture, canopy, roots, wind and contact |
+| \`shader-craft-forest-lod-temporal\` | detail selection, impostors, shimmer and history rejection |
+| \`shader-craft-frame-budgets\` | measure startup, warm frame times and visible tradeoffs |
 | \`shader-craft-library-*\` | choosing functions: every shader-craft library function with exactness and uses, one document per module |
 | \`shader-craft-sdf-library-guide\` | modeling: exactness tiers, blends, neighbor-checked repetition, deformation limits, GLSL and WGSL pitfalls |
 | \`shader-craft-rendering-pipeline\` | lighting rigs, shadows/AO, sky and fog, volumes, tonemapping, AA, performance |
@@ -18280,10 +18609,8 @@ document; never load every reference at once.
 | \`shader-craft-formula-code-couples-materials\` | masks, palettes, lighting terms, polish, motion |
 | \`shader-craft-video-to-effect\` | recreating a reference video as an effect (a person's own agent only) |
 
-The upstream skill ships render-verified starting shaders for these subjects: raymarched SDF scene, terrain, ocean,
-volumetric clouds, 2D SDF poster, pattern swatches, noise progression, noise terrain map, procedural city, alpine
-valley and coastal water. The subject routing reference names them as starting structures; build the equivalent
-effect from the shader-craft library.
+The paired library and examples have their own revision. See \`SHADER_CRAFT_PROVENANCE\` for each file's
+source repository, revision and blob hash.
 
 ## Output expectations
 
@@ -18361,68 +18688,41 @@ Fill these in before starting (leave a line blank to let the agent measure it fr
 - **Effect name:** \`<func name>\` (the effect's DSL function name; the effect is \`user.<func>\`)
 - **Must keep:** \`<the beats or objects you care about most, or blank>\`
 - **Allowed to skip:** \`<anything you already know you do not want, or blank>\`
-- **Target machine for fps:** \`<e.g. Apple M1, 1280\xD7720>\`
+- **Playback target.** Device, drawing buffer size, budget, required sync points and loop length.
 
 The video is the spec. Nothing in this document describes its content; you derive all of it from the frames
 (section 1) and get the breakdown approved before building.
 
 ## 0. Quality bar (read first; overrides anything below that conflicts)
 
-This is a showcase piece. **Visual and motion quality outrank performance.** Report fps, but do not trade detail or
-smoothness for speed without asking. Nothing is simplified without approval (section 9).
+Preserve the requested look and action within the specified budget. If the faithful version exceeds it, measure
+the shortfall and describe the visible tradeoff before changing the brief. Apply the checks that match the shot.
 
-**Done means every check below passes.** A check that fails is listed as failing. It is never "good enough".
-
-- **Motion**
-  - Pose, speed and camera never jump at a transition. Prove it with 10-frame strips at 1/60 s spacing around each
-    one: every change of gait or state (walk, run, stop, hop takeoff and landing, fall, turn), every camera move,
-    and the loop seam. A frame at second s of the clip is \`renderAt({ time: s / L })\`.
-  - Planted feet (or any contact: wheels, paws, hands) never slide. Prove it with a close-up strip of one full gait
-    cycle per gait.
-  - Gait phase is integrated (phase = \u222B speed / stride dt, computed analytically), so changing speed never jumps the
-    phase.
-  - Every state blends into the next: walk, run, stand and jump are weights eased over time, never 0/1 switches.
-  - Secondary motion (hair, ears, cloth, tails, antennae, foliage) is spring-damped: it lags, overshoots and settles.
-    Compute it analytically (damped responses to the body's acceleration events), so a fresh frame at any time
-    shows it correctly. A state texture can integrate it instead, but its output then depends on the frames rendered
-    before it, not on time alone, so a single \`renderAt\` frame cannot be trusted to show it; prove it on rendered
-    sequences.
-  - Jumps and thrown objects are ballistic under one gravity consistent with the scene's scale: anticipation squash,
-    stretch on the rise, squash on contact, a settle afterwards. Bouncing objects lose height (restitution below 1),
-    and their spin matches the distance they roll.
-  - The camera follows with critical damping, computed analytically. Never stepped, never averaged samples, no
-    jitter.
-- **Detail**
-  - At 1280\xD7720, anything covering more than 10 % of the frame shows three levels: silhouette, secondary forms
-    (folds, seams, ledges, lobes, clumps), and surface detail.
-  - Close-ups at 4\xD7 zoom of every hero object: characters at 8 gait phases plus mid-action, and props, terrain and
-    vegetation at near and mid distance.
-- **Reference**
-  - Every object is localized: list its visible parts (a flower has a head, stem and leaves; a tree has roots, trunk,
-    limbs and a crown) and build each part. An object reduced to its most obvious part fails.
-  - Colors are measured, not guessed: crop the same region in the reference and the render and compare mean RGB and
-    spread (section 3). Report the numbers.
-  - Every timeline row (section 1) has a side-by-side at the same time, with the remaining differences written down.
-- **Backends**
-  - The GLSL and WGSL programs render the same image: compare side-by-sides from both backends (\`setBackend\`) at the
-    timeline rows.
-
-**Process.** Work in milestones (section 7). After each milestone, critique your own renders against the reference,
-fix the 5 biggest differences and re-render, at least 3 passes. Show the strips, close-ups and side-by-sides before
-moving on. Judge motion as frame sequences; stills hide motion bugs. Do not stop or summarize while a check fails,
-and do not invent content the video does not show.
-
----
+- **Timing.** Use presentation timestamps relative to the start of the clip, especially for variable frame
+  rates. Compare adjacent frames at contact, reversal, occlusion and changes in speed. Preserve intentional
+  cuts, holds, skids and fixed cameras. Track a stationary landmark to separate camera drift from object motion.
+- **Contact.** Track planted anchors relative to their supporting surface. Integrate cadence over time when
+  speed changes. Fit airborne motion to takeoff, apex and landing. Check rolling travel against spin. Match
+  secondary movement to observed lag and settling. Use analytic responses when arbitrary seeks must work.
+- **Detail.** Inspect the silhouette, secondary forms and surface detail at delivery size. Measure positions,
+  proportions and colors on the original pixels. Enlarge crops for inspection only. Distinguish visible
+  structure from inferred geometry. Avoid adding detail that covers a defining shape or movement.
+- **Comparison.** Render the same presentation times on WebGL2 and WebGPU with \`setBackend\`. Match exposure,
+  seed, aspect and quality. Use a full frame, an aligned crop and a short synchronized sequence. Fix the most
+  visible error, then test a nearby time withheld from tuning. Record the timestamp of the worst remaining error.
+  For retained state replay equal steps from reset. \`renderAt\` pauses and samples a phase with zero elapsed
+  simulation time. It neither resets nor reconstructs history.
 
 ## 1. Reference breakdown (do this first, then stop for approval)
 
-Extract frames before writing any shader code. Draw the video into a canvas at exact times; upscaling first helps
-inspection. Then write the breakdown in the conversation with the items below and get the person's approval there.
-It is not a file in any repository.
+Inspect the clip before writing shaders. If the source is unreadable, identify the missing material. Keep the
+breakdown in the conversation and obtain approval as required by the app's authoring contract. For each visible
+effect use \`shader-craft-example-selection\` to find a close GLSL Studies source or paired local example. Identify
+what transfers, its license, the proposed representation and the shot that will test it.
 
-1. **Clip facts:** duration L, resolution and aspect, cuts or one continuous shot, whether it loops.
-2. **Shot timeline.** Sample every 0.5 s (finer around fast action). For each row: time, beat name, what the frame
-   shows, and where the subject is (on what, doing what). Beats must later land within \xB10.25 s.
+1. **Clip facts.** Duration L, frame dimensions, aspect, cuts, delivery rate if specified and whether it loops.
+2. **Shot timeline.** For each beat mark onset, peak, release and any required synchronization. Sample more
+   densely where motion changes. Record what appears, its position and which edge disappears at an overlap.
 3. **Object inventory.** For every object that is ever larger than about 2 % of the frame: its parts, shape language,
    size relative to a known reference (the main character's height is usually the best ruler), position relative to
    other objects, and the frames where it is best seen. Measure sizes and positions from several frames, and check
@@ -18441,21 +18741,16 @@ It is not a file in any repository.
 
 ## 2. Goal and priorities
 
-- **Goal:** a real-time interpretation that reads as the same shot: the same beats at the same times, the same
-  composition and camera moves, the same palette and light, believable motion.
-- **Not the goal:** a pixel match. Offline-rendered references have millions of blades and leaves. Match the richness
-  with clumped geometry near the camera and detailed shading farther away, not by dropping detail.
-- **When you must trade off:** (1) smooth, physical subject and camera motion, (2) composition and timing,
-  (3) object detail, (4) light and palette, (5) particles and atmosphere effects. Performance comes after all of
-  these.
+Match the approved beats, framing, motion, palette and light. Select a diagnostic for each uncertainty.
+For an overlap, inspect flat material IDs around the crossing. For a moving highlight, freeze the pose and
+vary the light to distinguish a surface reflection from a screen effect. Compare again during playback.
 
-## 3. Comparison tooling (build it before the first milestone)
+## 3. Comparison tools
 
-Keep it in your scratch space, never in the deliverable or in a repository. It costs an hour and saves days. The
-renders come from \`renderAt\`; the tools only read the images it returns and the reference frames.
+Use the host's rendering and playback commands. Keep comparison tools out of the repository and the delivered effect.
 
 - **Frame viewer:** renders the effect at chosen times (\`renderAt\` after \`setLoopDuration({ seconds: L })\`), a crop
-  or zoom of them, and a live view with an fps readout.
+  or zoom of them, and a live view with frame timing.
 - **Side-by-side:** the reference frame and the render at the same time, full frame or the same crop.
 - **Pixel measurement:** mean RGB and 10/50/90 percentiles over a cropped region in both images, filtered by a simple
   class test (green-dominant for grass and foliage, red over green over blue for soil).
@@ -18477,15 +18772,15 @@ frame with the measured patch colours painted on passes a colour-only check.
   cells that match the reference at each timeline row. Measure it on the reference itself first (two different
   shots; the same shot 1 s apart) so the number has a scale.
 - **Optional: a fresh reviewer.** When your tool can start a subagent, have one with no access to the conversation
-  or the source judge the side-by-sides against the section 0 checklist.
+  or the source judge the side-by-sides against the applicable checks in section 0.
 
 ## 4. Scene construction
 
-- **Model:** SDF raymarching (the raymarched SDF scene structure; borrow ground marching and fog from the terrain
-  structure, see \`shader-craft-subject-routing\`). Scene contract \`vec2 map(vec3 p)\` returning
-  \`vec2(distance, materialId)\`, with material ids as named constants. Split work into passes where it helps (for
-  example a half-resolution volume or bloom pass on an internal texture).
-- **Scale:** the main subject's height is 1 unit unless the breakdown says otherwise. Place everything from the
+- **Model.** Choose from the measured shot. For graphic animation, composite 2D masks in layer order. For
+  sculpted solids, use an SDF returning distance and material ID. For landscapes, combine a heightfield with
+  separate solid intersections where needed. For clouds, integrate the visible density interval. Identify
+  the layer or hit that owns each occlusion. Split passes only where the target host supports them.
+- **Scale:** choose a visible reference length. Place everything from the
   measured relative positions, then tune against the side-by-sides.
 - **Bounds and LOD:** a bounding volume around every object group; evaluate detailed SDFs only inside it, and blend
   the bound into the detail near its margin so the field stays continuous (soft shadows read the bound). Reduce noise
@@ -18501,18 +18796,15 @@ frame with the measured patch colours painted on passes a colour-only check.
 
 ## 5. Animation
 
-- Key the timeline in clip seconds and convert once: \`float T = time * CLIP_SECONDS;\`, where \`time\` is the engine's
-  0..1 loop phase and \`CLIP_SECONDS\` is a named constant equal to L, the loop length set with
-  \`setLoopDuration({ seconds: L })\`. The effect cannot read the loop length, so the constant carries it. While
-  building, an agent-only \`START_TIME\` offset shifts the clip (\`T = mod(time * CLIP_SECONDS + START_TIME,
-  CLIP_SECONDS)\`), and an agent-only \`FREEZE_TIME\` (\u2265 0 freezes on that second) holds a pose; both are removed before
-  delivery.
-- Everything is computed analytically from \`T\`: keyed speeds integrated exactly, foot planting by phase, closed-form
-  springs for secondary motion, ballistic arcs for jumps and props, and a camera follow solved in closed form.
-  Evaluate the subject state once per pixel before marching, not inside \`map\`.
-- Key the timeline to the breakdown: speed keys (time, speed, cadence), event times (jumps, contacts, interactions),
-  and camera holds per beat. A pause on the reference (settling on a ledge, gathering for a jump) is part of the
-  timing; reproduce it.
+- Convert to clip seconds once. For a loop use \`CLIP_SECONDS * fract(time)\` in both shaders. The constant
+  equals the length L set with \`setLoopDuration({ seconds: L })\`. For a one-shot sample, use
+  \`CLIP_SECONDS * clamp(time, 0.0, 1.0)\` so phase 1 holds the end where the host preserves that phase.
+  For inspection, \`START_TIME\` offsets the clip clock in seconds. A nonnegative \`FREEZE_TIME\` overrides
+  that clock with the specified second. Remove these controls and their branches before delivery.
+- Evaluate pose once per pixel before marching. Integrate keyed speeds and cadence analytically where possible.
+  If state depends on prior frames, verify a sequence from reset. Keep intentional discontinuities on the
+  observed frames. For a one-shot clip sample within the shot and hold its last pose for inspection. Explain
+  the host's repeating playback and never invent a bridge across a cut.
 - Props that interact with the subject (balls, doors, ropes) are keyed relative to the subject, so retiming the
   subject keeps them in place.
 - Anything that cycles inside the clip (a gait, a flag, water) completes a whole number of cycles over the loop, or
@@ -18520,33 +18812,26 @@ frame with the measured patch colours painted on passes a colour-only check.
 
 ## 6. Camera, light and atmosphere
 
-- **Camera:** a damped follow with per-beat holds and offsets taken from the camera log (pull-backs, holds, rushes,
-  height changes), blended with smooth weights. Check framing numerically: subject height in frame and horizon line
-  against the reference at every timeline row.
+- **Camera.** Reproduce the measured camera, including a locked view. Use damping only when the movement
+  shows it. Compare the horizon and subject height at each beat.
 - **Light:** key direction and color from the breakdown, sky and bounce fill, soft shadows that never go black, AO.
 - **Sky, clouds, haze, god rays, particles:** as the breakdown shows. Cheap 2D or analytic versions are fine where
   the reference treats them as background (section 9).
 - **Pipeline:** linear lighting, exposure, a tonemapper chosen by comparing measured saturation with the reference,
-  \`linearToSrgb\`, vignette if the reference has one, and \`ditherTPDF\`. The loop seam is clean (fade or matched end
-  state): render \`time\` 0 and just under 1 side by side.
+  \`linearToSrgb\`, vignette if the reference has one, and \`ditherTPDF\`. For loops, play through the seam twice. Check position,
+  velocity, light and procedural phase. Use a fade only if the source has one.
 
 ## 7. Milestones
 
 1. **Breakdown and tooling** (sections 1 and 3). Stop for approval in the conversation.
 2. **Blockout and timeline:** stand-in shapes for everything, the subject moving through every beat, the camera
    following. Check every timeline row with \`renderAt\` (or the agent-only \`FREEZE_TIME\`) against the reference.
-3. **Motion:** final gait, states, secondary motion, jumps and prop interactions. Prove smoothness with strips and the
-   probe.
-4. **Subject detail:** the sculpted character or subject, close-ups at 8 phases plus mid-action.
-5. **Environment detail:** every object built from its parts, matched by side-by-side and measured color.
-6. **Light, color and atmosphere:** matched by sampled pixels.
-7. **Reference pass:** walk every timeline row and every object again, and fix the biggest remaining differences.
-8. **Performance pass:** keep the look. First exact changes (precomputation, tighter culling, skipping detail that
-   cannot win a min or smax), verified by the diff tool to change nothing; then near-exact ones with their measured
-   difference reported. Report per-beat times before and after, on both backends.
-
-At every milestone, render the timeline times next to the reference, plus the strips and close-ups from section 0;
-then critique, fix and re-render, at least 3 passes, before moving on.
+3. **Motion and detail.** Verify action, secondary responses, contacts and occlusion in motion. Match subject
+   and environment with measured close-ups, then match lighting and atmosphere.
+4. **Review.** Compare every beat on both backends. Correct the largest mismatch and repeat the original
+   and withheld frames. Report remaining errors or unverified checks.
+5. **Performance.** Compare warm runs of a typical beat and the most expensive beat using the same size,
+   quality and timing. Follow the frame budget method in \`shader-craft-frame-budgets\`.
 
 ## 8. Controls and deliverables
 
@@ -18558,18 +18843,14 @@ then critique, fix and re-render, at least 3 passes, before moving on.
   expensive features. Named constants hold the rest of the keyed timeline, including \`CLIP_SECONDS\`.
 - **Deliverable:** the effect: its definition plus the GLSL and WGSL source of every program, each bundled with
   \`bundleShader\` and passing \`checkShader\`, rendering the same image on both backends. Report in the conversation:
-  a tuning guide, the simplifications and why, the section 0 checklist marked pass or fail with its evidence,
-  measured color matches, and fps per beat on each backend. The breakdown stays in the conversation; there is no
-  separate shader file or reference document in a repository.
+  a tuning guide, the simplifications and why, evidence for each applicable check in section 0,
+  measured color matches and timings on each backend. Keep the breakdown in the conversation.
 
 ## 9. Simplifications
 
-Allowed without asking: no depth of field, no motion blur; background clouds and birds as 2D layers; faces left
-unmodelled when the reference never shows them.
-
-Everything else needs approval first. That includes shading-only ground cover, decal-only props, fewer or simpler
-background objects, dropping shadows or detail for speed, and any change to the timeline or camera that departs from
-the reference.
+Use the approved omissions. Keep details that explain the shot, including focus, shadows and background
+action where they matter. Identify each approximation and the frame where it is most visible. If a required
+effect needs a different host or changes the requested deliverable, explain the constraint and get approval.
 `;
 
 // src/knowledge/shader-craft/references/composition-and-debugging.ts
@@ -22167,6 +22448,7 @@ or fog that ignores the sky.
 - Lighting
 - Shadows, occlusion, thickness
 - Color and materials
+- Material sampling, vegetation and temporal history
 - Sky, fog and aerial perspective
 - Volumes
 - Exposure and tonemapping
@@ -22257,6 +22539,12 @@ Rules that keep it believable:
   overcast, 10000 K blue sky.
 - Metals have no diffuse: \`metal = 1\` with \`albedo\` as the specular color (gold \`vec3(1.0, 0.78, 0.34)\`).
 
+## Material sampling, vegetation and temporal history
+
+Use \`shader-craft-material-sampling\` for grain and local masks, \`shader-craft-vegetation-habitats\` for rooted
+plants and \`shader-craft-forest-lod-temporal\` for reprojection, coverage and shimmer. For diffuse light transfer
+and underwater scenes see \`shader-craft-world-rendering\`.
+
 ## Sky, fog and aerial perspective
 
 - \`simpleSky(rd, sunDir)\` is a cheap gradient with sun glow. \`atmosphereSky(rd, sunDir, heightKm, intensity)\` is
@@ -22271,8 +22559,23 @@ Rules that keep it believable:
 
 ## Volumes
 
-- Integrate with \`volumeStep(radiance, transmittance, sigmaT, inScatter, ds)\`. It is energy-conserving, so dense
-  media stay stable with 30-60 steps. The naive \`radiance += T * S * ds\` over-brightens and leaks light.
+Check the installed library before adopting upstream fixes. For a ray parallel to a box face, reject an origin
+outside that slab and leave the interval unconstrained inside it. Never multiply zero by an infinite reciprocal.
+At zero height falloff use the uniform fog limit \`1.0 - exp(-density * distance)\`.
+
+For nonnegative extinction and step length ds, let x be their product in each color channel.
+Accumulate the source scaled by incoming transmittance and \`ds * (1.0 - exp(-x)) / x\` before updating
+transmittance. Near zero use the limit
+\`ds * (1.0 - x/2.0 + x*x/6.0)\` in place of the quotient including ds. A transparent channel still carries
+emission. Use a safe denominator even in an unselected WGSL expression. Check a transparent channel next to
+an absorbing one, then halve ds and compare with the analytic constant-density slab.
+
+For sparse fog, include all interpolation neighbors in each brick's extinction bound. Traverse brick intervals
+in ray order. Count bound violations and exhausted step budgets separately. Compare noisy transmittance
+estimates averaged across seeds with a deterministic fine march. A single matching frame cannot establish bias.
+
+- Inspect the installed \`volumeStep\` on both backends. A clamped denominator alone still suppresses emission
+  at zero extinction. When necessary apply the per-channel integral above in both shaders.
 - Phase in artist units: multiply \`phaseHG\` / \`phaseDualHG\` by 4\u03C0 so isotropic scattering is 1 and the sun term is
   on the same scale as an ambient color. Without that, the ambient term dominates and clouds look flat.
 - Clouds: density = coverage-remapped fBm times a height profile; light-march 4-6 samples toward the sun with a
@@ -22303,7 +22606,10 @@ tonemap or encode twice: a washed-out, low-contrast image usually means double e
 - Patterns on surfaces: filter instead of supersampling. \`filteredChecker\`, \`filteredGrid\` and \`filteredStripes\`
   integrate over the pixel footprint. In a raymarcher the footprint is \`t * 2.0 / (resolution.y * focal)\`, which
   needs no derivatives.
-- Noise: fade octaves whose period approaches 2 pixels instead of letting them alias.
+- For filtered fBm, convert the footprint into cells per sample. In a volume take the larger of pixel width
+  and ray step in the same space. Multiply each octave by \`1.0 - smoothstep(0.25, 0.5, width)\` and scale width
+  by the octave frequency ratio. Normalize by the requested spectrum so dropping detail does not boost the
+  lower bands. Return zero for no octaves. Use the same bounds and weights in both shaders.
 
 ## Performance checklist
 
@@ -22314,6 +22620,56 @@ tonemap or encode twice: a washed-out, low-contrast image usually means double e
 - Prefer analytic derivatives (\`gradientNoiseD\`) over 4-6 extra noise evaluations for normals.
 - Put heavy post-processing (blur, bloom) in its own pass on a smaller internal texture (for example \`width: "50%"\`),
   and make costly features a \`define\` global so the compiler removes them when they are off.
+`;
+var MATERIAL_SAMPLING = `# Stochastic material sampling
+
+In the shader-skills patinated brass example, split each cell into triangles. Use the same integer vertex ID
+on both sides of an edge. Hash it to a local rotation and offset. Blend the three transformed grain samples
+with barycentric weights. Squaring and renormalizing the weights retains contrast. Keep trim, lettering and
+engraved recesses in authored coordinates. Debug the grain, recess and their product as RGB. Blue must disappear
+outside the green mask, even under a moving light.
+
+For textures, take gradients of the continuous UV before any cell-dependent branch. For a rotation R and offset b,
+sample at R\xB7uv + b with gradients R\xB7dx and R\xB7dy. Use \`textureGrad(tex, uv2, gx, gy)\` in GLSL and
+\`textureSampleGrad(tex, samp, uv2, gx, gy)\` in WGSL. Apply the same transform to color, normals and roughness.
+Bring tangent-space slopes back into one frame before blending. Differentiate the final blended height for
+relief so changes in the weights affect the normals. Keep masks linear. Inspect a grazing view in motion.
+`;
+var VEGETATION_HABITATS = `# Vegetation habitats and anchored wind
+
+In Woodland Edge, choose stable candidate roots from world-cell IDs. Exclude open water, derive moisture from
+bank distance and use accepted crowns to estimate shade at each understory root. Widening the wet bank should
+change species without reseeding the grove. Opening a clearing should change canopy cover without moving water.
+
+Apply wind and contact to the rest pose. Give the root zero displacement, rotate the normal with the stem,
+expand bounds for the furthest tip and shorten steps through distorted SDFs. Evaluate the same parent bend
+at every detail level. For interactive contact use an internal texture with displacement and recovery velocity.
+Keep the grid anchored in world space as the camera moves. Clear newly exposed cells before updating them.
+Check a stationary root, the tip at maximum gust and the trail left after the contact ends.
+`;
+var FOREST_LOD_TEMPORAL = `# Forest LOD and temporal shimmer
+
+Share parent bend, seed and shading between individual branches and a distant crown. For positive forward
+depth z, vertical focal length f in half-frame units and framebuffer height H, an omitted transverse detail e
+spans \`e * f * H / (2.0 * z)\` pixels.
+Cull behind-camera instances before division. Blend over an error interval. Test a resize and a moving view.
+
+An atlas needs matching coverage, normal, depth and material data. Select the view in tree space. Gate depth
+by coverage, sample it with nearest filtering and refine the ray hit within the slice. Keep color filtering
+inside the tile. A flat card cannot reproduce depth-dependent overlap. Where the host has no atlas or mesh
+pass, describe an analytic crown as a proxy.
+
+## Temporal reprojection
+
+Reproject the previous deformed position with the previous camera. Reject a cut, off-screen UV, a change
+between sky and geometry, inconsistent depth or a different material. Test neighboring depths individually
+before interpolating valid history. Clamp accepted history to the current neighborhood. For a flat reflection,
+test a virtual point along the viewing ray extended by the reflected path length. Reject that approximation
+on curved surfaces. Reset on a camera cut or a change to the buffer layout.
+
+Compare luminance only on mutually visible pixels. Show rejected history separately so newly exposed areas
+do not count as shimmer. Test a fixed camera, a sideways move, wind alone, an occluder and a cut. Replay the
+same steps on both backends. A previous frame sampled at the same screen pixel can belong to another tree.
 `;
 
 // src/knowledge/shader-craft/references/sdf-library-guide.ts
@@ -22598,7 +22954,13 @@ Refine from global to local:
 - One noise layer before many octaves.
 - Performance after the visual target is clear.
 
-Avoid adding noise to hide weak structure. Noise should express a material or natural process.
+Render a baseline at the target size. Inspect it as a thumbnail, in full and at the weakest crop. Pick one
+failure and predict what a debug view will show. If a branch disappears during a gust, draw its bounds first.
+If it stays inside them, inspect the hit distance and material ID before changing shading. Anchor surface detail
+in the space where it forms. Inspect contact in motion, a close crop for sliding and a distant view for shimmer.
+Retest the original view and a second view withheld from tuning. Keep the timestamp of any residual mismatch.
+
+For profiling and optimization see \`shader-craft-frame-budgets\`.
 
 ## 6. Review Checklist
 
@@ -22619,6 +22981,20 @@ Before finalizing:
 - The agent-only debug and time controls are gone.
 - The response explains the globals a person can tune.
 `;
+var FRAME_BUDGETS = `# Frame budgets
+
+- Fix the framebuffer size, quality, seed, inputs, exposure, camera path and simulation history. Choose a typical
+  view, the slowest beat and a detail at risk. Separate startup, streaming and shader compilation from warm play.
+- Time the complete effect, isolate one pass, then restore the whole workload. A big change with resolution
+  points to pixel cost. Check march steps and shadow samples before reducing resolution. For shafts, compare
+  a smaller internal target and inspect depth edges. A cached field must be invalidated when its inputs change.
+- Warm both versions. Alternate baseline, candidate, candidate, baseline to reveal drift. Report device, backend,
+  timing method, sample count, median and p95 milliseconds and run-to-run spread. Overlapping runs can be
+  inconclusive. GPU timestamps, CPU submission and displayed frame intervals measure different work. A readback
+  includes synchronization. Keep captures and \`renderAt\` calls out of playback timing.
+- Recheck moving edges and the fixed crop at the original settings. If the brief sets a budget, report the
+  shortfall and the visible cost of the proposed tradeoff before changing the target.
+`;
 
 // src/knowledge/shader-craft/references/subject-routing.ts
 var SUBJECT_ROUTING = `# Subject Routing
@@ -22632,8 +23008,10 @@ Shorthand: "couples-sdf 17" is section 17 of \`shader-craft-formula-code-couples
 "couples-materials" name \`shader-craft-formula-code-couples-terrain\` and \`-materials\`; "cookbook" is
 \`shader-craft-formula-cookbook\`; "sdf-library-guide", "rendering-pipeline" and "library-index" name the
 \`shader-craft-sdf-library-guide\`, \`shader-craft-rendering-pipeline\` and \`shader-craft-library-*\` references.
-Starting structures are the upstream skill's render-verified template shaders, named here so you can rebuild their
-structure as an effect from the shader-craft library.
+Use \`shader-craft-example-selection\` for GLSL Studies sources and offline assembly. See
+\`shader-craft-research-studies\` for optical paths, splats and simulations, and \`shader-craft-world-rendering\`
+for underwater scenes and light transport. The table names starting structures. Check the paired examples
+and library installed in the target before calling a helper.
 
 ## Contents
 
@@ -22764,6 +23142,81 @@ The formula files name operators by geometry so they stay reusable. Typical subj
 | coverage field | clouds, foliage canopy, fog banks |
 | sparse stochastic spot field | freckles, stars, sparkles, pores |
 | stratified material channels | rock / grass / snow layering |
+`;
+var EXAMPLE_SELECTION = `# GLSL Studies example selection
+
+Search the README in gokayfem/glsl-studies by subject and open the source linked from the closest preview. For the
+original collections, a local checkout can print the complete fragment with
+\`python3 tools/studies.py source volumes/23\`. For sculpt, materials, volumes and interfaces the runnable
+fragment lives under \`animated/\`. Their \`lib/\` modules may require common layers and earlier studies. Use
+\`python3 tools/studies.py source sculpt/13 --library\` to resolve them. Other collections use \`lib/\` for the
+complete shader. Check \`credit.md\`, \`LICENSE\`, \`THIRD_PARTY_NOTICES.md\` and the specific header before reusing code.
+Keep the applicable notices. The finished effect has no network dependency on either repository.
+
+For the standard original study, use the actual framebuffer size for \`uResolution\`. In GLSL and WGSL compute
+study seconds as \`3.0 * fract(time)\` and use the loop branch where \`uLoop\` exists. A 4:3 view at phase 0.4
+corresponds to the still at 1.2 seconds. Verify per-study controls in source before binding globals. A generic
+control name can drive a gust in one scene and a diagnostic in another.
+
+The \`showcases/\` comparisons come from shader-skills. Use 16:9, seconds and a zero-based frame counter.
+Compare the baseline and applied function at the same inputs. Read the underlying multipass graph before
+porting a simulation. In particular, the jump flood example uses a nearest-filtered 256 \xD7 256 RGBA32F
+ping-pong texture. Seed at reset, halve the jump from 128 to 2 over successive updates, then take the unit
+step in the image pass and preserve the sign. Match integer texel reads with GLSL \`texelFetch\` and WGSL
+\`textureLoad\` and check the boundary coordinates explicitly.
+
+## Choose by motion and contact
+
+| GLSL Studies source | What to inspect in the effect |
+|---|---|
+| \`coupled/11\` pond after rain | Freeze the impact point from the leaf pose at release. Start the ripple at impact. Delay the fish response by distance divided by wave speed and ease it back before the next event. Compare the front and fish masks separately. |
+| \`collective/03\` school splitting around a rock, \`fluids/02\` cylinder wake | Check clearance at the obstacle, downstream convergence and stable IDs. Distinguish analytic paths from transported state. |
+| \`growth/02\` roots around stones, \`locomotion/01\` inchworm, \`everyday/01\` settling leaves | Anchor contacts in object or world space. Isolate the leading edge or planted endpoint at the reversal. |
+| \`microscopic/02\` cilia, \`resonance/03\` Chladni plate, \`astronomy/03\` shepherd moon | Separate spatial phase from the loop oscillator. Inspect a node, a traveling crest or the moving gap at several phases. |
+| \`memory/01\` fogged glass | Compare the passing fingertip and the decaying trace. Reconstruct a known path analytically or persist the field for interactive input. |
+| \`terrain/63\` flooded valleys, \`terrain/67\` desert pavement | Share a water datum across the catchment. Transition from resolved stones to filtered detail as their projected size shrinks. |
+`;
+var RESEARCH_STUDIES = `# Research studies
+
+Use the shader-skills \`templates/\` and \`multipass/\` sources to trace the math and debug paths. Verify
+that both languages support the technique in the target host. The upstream relativity, splat and transfer
+modules describe techniques that may require local implementations.
+
+- **Optics and relativity.** In \`morpho\`, keep pigment and veins in wing space and vary the structural return with orientation.
+  In \`comb-jelly\`, intersect the ellipsoid twice, attenuate the far comb rows through the gel and add the near
+  rows last. In \`lensed-disk\`, integrate the Schwarzschild orbit in its plane with bounded angular steps.
+  For inverse radius u in Schwarzschild units use u\u2033 = 1.5u\xB2 \u2212 u. Check capture, escape and disk crossings.
+  Cache a ray path only while the camera and geometry it depends on remain fixed.
+- **Feedback.** For \`reaction-diffusion\`, store concentrations in RG, read a four-neighbor Laplacian, apply
+  diffusion, reaction, feed and removal at fixed steps, then derive relief from the resulting field.
+  For \`tidal-inlet\`, reconstruct face depths above the higher bed or gate, bound total outgoing flux by available water
+  and use each face flux with opposite signs in neighboring cells. Track boundary flow and sediment separately.
+  A closed gate and still lake should preserve volume and show no spurious current.
+- **Distance fields and Gaussian splats.** For \`mesh-sdf-baker\`, compare the sampled field with exact triangle distance
+  and winding sign, subtract an error margin from steps and refine bracketed hits. For \`seed-head-splats\`,
+  reject near-plane crossings before projection, transform covariance into screen space and check eigenvalues.
+  When widening tiny ellipses, scale opacity by the square root of the old to new determinant ratio. Compare
+  accumulated coverage in motion. See \`shader-craft-rendering-pipeline\` for filtering, transport and history.
+`;
+var WORLD_RENDERING = `# World rendering
+
+Start with camera motion and the gaps between layers. Use shader-skills' world templates for the shot.
+Inspect the native graph for retained light transport. When adapting a WebGPU world, trace the host bindings and
+camera transforms that supply the WGSL. Identify substitutes for mesh generation, atlas baking and streaming.
+
+- **Currents and light.** In \`streamline-press\`, integrate in both directions and taper paper-noise samples
+  along the streamline. In \`kelp-passage\` keep blade bases anchored. In \`sponge-shelf\` compare inner and outer
+  wall normals. Orbit \`ribbed-wreck\` until ribs overlap and view grazing-ray cost. For \`tide-observatory\`
+  separate the moon's silhouette from its sunlit fraction. Turn fog off to check the depth layers.
+
+## Light transfer
+
+For a room, use visibility, patch area, facing cosines and inverse squared distance to weight diffuse exchange.
+Limit the sum of transfer weights. Seed direct illumination, then gather each iteration from the last complete
+solution in a separate floating-point texture. Invalidate it when the lamp, geometry or reflectance changes.
+Compare direct light alone with the full result. For a curled leaf, keep front and back spherical harmonic
+coefficients in identical order in GLSL and WGSL. Reconstruct irradiance for the lamp direction before applying
+local pigment and Beer-Lambert transmission. Inspect negative ringing near the fold against direct evaluation.
 `;
 
 // src/knowledge/shader-craft/references/terrain-production.ts
@@ -23070,11 +23523,21 @@ All library implementations are original MIT code, with technique credits in SHA
 var SHADER_CRAFT_CATEGORY = "shader-craft";
 var UPSTREAM = SHADER_CRAFT_PROVENANCE.upstream;
 var REFERENCES = "skills/shader-art-coding/references/";
-function source(path, techniques) {
-  return `shader-skills by gokayfem (${UPSTREAM.license}, ${UPSTREAM.copyright}), ${path} at ${UPSTREAM.commit}; techniques: ${techniques}`;
+function source(id, path, techniques) {
+  const { guidance, files } = SHADER_CRAFT_PROVENANCE;
+  const inputs = files.filter((file) => file.adaptedAs.includes(id));
+  const revision = inputs.find((file) => file.path === path)?.revision;
+  const origin = revision ? guidance[revision] : UPSTREAM;
+  const parts = [`shader-skills by gokayfem (${origin.license}, ${origin.copyright}), ${path} at ${origin.commit}`];
+  if (revision) parts.push(`paired library: ${UPSTREAM.repository} at ${UPSTREAM.commit}`);
+  if (inputs.some((file) => file.revision === "studies")) {
+    const studies = guidance.studies;
+    parts.push(`${studies.repository} at ${studies.commit} (${studies.license}, ${studies.copyright})`);
+  }
+  return [...parts, `techniques: ${techniques}`].join("; ");
 }
 function doc(id, title, content, path, techniques, tags) {
-  return { id, title, content, category: SHADER_CRAFT_CATEGORY, source: source(path, techniques), tags };
+  return { id, title, content, category: SHADER_CRAFT_CATEGORY, source: source(id, path, techniques), tags };
 }
 var QUILEZ_SDF = "Inigo Quilez (distance-function, smooth minimum and repetition articles)";
 var LIBRARY_MODULE_SOURCES = {
@@ -23137,6 +23600,62 @@ var SHADER_CRAFT_DOCUMENTS = [
     ["routing", "subject", "characters", "plants", "landscape", "buildings", "materials", "2d", "motion design"]
   ),
   doc(
+    "shader-craft-example-selection",
+    "GLSL Studies: example selection, assembly, clocks and coupled motion",
+    EXAMPLE_SELECTION,
+    `${REFERENCES}example-selection.md`,
+    "G\xF6kay Aydo\u011Fan (GLSL Studies collections, pond after rain and study tooling); shader-skills jump flooding",
+    ["glsl studies", "coupled", "pond", "motion", "uTime", "uLoop", "jump flood", "example selection", "showcases"]
+  ),
+  doc(
+    "shader-craft-research-studies",
+    "Research studies: relativity, optics, feedback, mesh SDFs and Gaussian splats",
+    RESEARCH_STUDIES,
+    `${REFERENCES}research-studies.md`,
+    "Bruneton (Schwarzschild orbits), Pearson (reaction diffusion), Audusse et al. (hydrostatic reconstruction), Zwicker, Kerbl and Yu et al. (splats)",
+    ["research", "relativity", "lensed disk", "gaussian splats", "splat covariance", "morpho", "reaction diffusion", "tidal inlet", "mesh sdf", "comb jelly"]
+  ),
+  doc(
+    "shader-craft-world-rendering",
+    "World rendering: currents, underwater scenes, lighting and diffuse transfer",
+    WORLD_RENDERING,
+    `${REFERENCES}world-rendering.md`,
+    "Cabral and Leedom (streamlines), Goral et al. (diffuse transfer), shader-skills world examples",
+    ["world rendering", "kelp", "sponges", "wreck", "current", "radiosity", "transfer", "spherical harmonics", "curled leaf"]
+  ),
+  doc(
+    "shader-craft-material-sampling",
+    "Stochastic material sampling: tiled grain, local masks and relief",
+    MATERIAL_SAMPLING,
+    `${REFERENCES}material-sampling.md`,
+    "Morten S. Mikkelsen (hex tiling), SamG-Coder (SmartImposter ground sampling and KingdomComeGlueMapper UV audit)",
+    ["stochastic", "material sampling", "grain", "patina", "brass", "textureGrad", "textureSampleGrad", "tiling"]
+  ),
+  doc(
+    "shader-craft-vegetation-habitats",
+    "Vegetation habitats: moisture, canopy, understory and anchored wind",
+    VEGETATION_HABITATS,
+    `${REFERENCES}vegetation-habitats.md`,
+    "SamG-Coder (SmartImposter stand growth and biome roles), G\xF6kay Aydo\u011Fan (GLSL Studies wind)",
+    ["vegetation", "habitats", "woodland edge", "groves", "foliage", "canopy", "understory", "wind", "grass contact"]
+  ),
+  doc(
+    "shader-craft-forest-lod-temporal",
+    "Forest LOD: impostors, temporal reprojection, shimmer and disocclusion",
+    FOREST_LOD_TEMPORAL,
+    `${REFERENCES}forest-lod-temporal.md`,
+    "SamG-Coder (SmartImposter-WebGPU, LawnGrass), 0beqz (realism-effects)",
+    ["forest lod", "temporal", "reprojection", "disocclusion", "shimmer", "impostors", "atlas", "projected error", "history"]
+  ),
+  doc(
+    "shader-craft-frame-budgets",
+    "Frame budgets: measuring shader cost and preserving motion",
+    FRAME_BUDGETS,
+    `${REFERENCES}frame-budgets.md`,
+    "shader-skills frame budgets and optimization procedure",
+    ["benchmark", "frame budgets", "median", "p95", "profiling", "optimization", "timing", "startup"]
+  ),
+  doc(
     "shader-craft-shader-workflow",
     "Shader workflow: visual contract, layering order and review checklist",
     SHADER_WORKFLOW,
@@ -23165,7 +23684,7 @@ var SHADER_CRAFT_DOCUMENTS = [
     "Rendering pipeline: lighting, shadows, sky and fog, volumes, tonemapping and antialiasing",
     RENDERING_PIPELINE,
     `${REFERENCES}rendering-pipeline.md`,
-    "Inigo Quilez (soft shadows, AO, fog, filtered patterns); Filament documentation (GGX); Brian Karis (environment BRDF); Stephen Hill (wrap lighting, ACES fit); Barre-Brisebois and Bouchard (translucency); Sebastien Hillaire (volumes, sky); Andrew Schneider (clouds); Troy Sobotka and Benjamin Wrensch (AgX); Khronos Group (PBR Neutral); Bjorn Ottosson (Oklab); Krystek (blackbody); Neckel (limb darkening); Jorge Jimenez (interleaved gradient noise); Martin Roberts (R2); Keinert et al. (enhanced sphere tracing)",
+    "Inigo Quilez (soft shadows, AO, fog, filtered patterns); Filament documentation (GGX); Brian Karis (environment BRDF); Stephen Hill (wrap lighting, ACES fit); Barre-Brisebois and Bouchard (translucency); Sebastien Hillaire (volumes, sky); Andrew Schneider (clouds); Troy Sobotka and Benjamin Wrensch (AgX); Khronos Group (PBR Neutral); Bjorn Ottosson (Oklab); Krystek (blackbody); Neckel (limb darkening); Jorge Jimenez (interleaved gradient noise); Martin Roberts (R2); Keinert et al. (enhanced sphere tracing); Amanatides and Woo (grid traversal)",
     [
       "rendering",
       "lighting",
@@ -23180,7 +23699,9 @@ var SHADER_CRAFT_DOCUMENTS = [
       "linear",
       "srgb",
       "antialiasing",
-      "performance"
+      "performance",
+      "sparse fog",
+      "octave filtering"
     ]
   ),
   doc(
@@ -23304,6 +23825,8 @@ var SHADER_CRAFT_DOCUMENTS = [
       "footage",
       "breakdown",
       "timeline",
+      "timestamps",
+      "occlusion",
       "renderAt",
       "setLoopDuration"
     ]
@@ -24298,7 +24821,7 @@ yourCustomEffect (whatever name you gave it)
 | Error Code | Meaning | Fix |
 |------------|---------|-----|
 | **S001** | Unknown effect | Check that create_effect succeeded first. Check the exact name. Check for "search user". |
-| **S005** | Illegal chain | A generator is in the middle of a chain. Generators must be first. |
+| **S005** | Illegal chain | In 1.x (or under \`shaders 1\`), a starter cannot appear in the middle of a chain and must be first. In 2.x, starters are allowed inline after another step. |
 | **S006** | Missing write() | Add \`.write(o0)\` at end of chain |
 
 ### PARAMETER NAMES - USE analyze_effect TO DISCOVER
@@ -24324,7 +24847,7 @@ The DSL program structure depends on the effect type.
 
 ### Effect Type Detection
 
-1. **STARTER (synth/*):** The effect needs no input.
+1. **STARTER (synth/*):** The effect needs no input at the start of a chain. In 2.x, a starter may also appear inline after another step (filling its first unset matching input, or replacing the chain's image when none is unset).
 2. **Has a tex: parameter:** The effect is a mixer and needs two inputs.
 3. **3D effect:** The chain needs render3d() at the end.
 4. **POINTS effect:** You MUST wrap the effect with pointsEmit/pointsRender.
