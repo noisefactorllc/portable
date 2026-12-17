@@ -23,6 +23,8 @@ Portable Effects are self-contained shader packages that work across all Noise F
 
 ## Creating New Effects
 
+For an animated environment, the [Noisemaker scenery skill](https://raw.githubusercontent.com/noisefactorllc/noisemaker/main/.agents/skills/noisemaker-scenery/SKILL.md) explains how to build a looping starter with depth, independent particles and paired shaders, then verify the exported ZIP in Foundry and Noisedeck.
+
 The easiest way to create effects is with [Foundry](https://foundry.noisedeck.app/), a web-based shader editor with live preview. You can also work directly with the files in this repository. Effects you create can be imported into Noisedeck or other Noise Factor applications.
 
 ---
