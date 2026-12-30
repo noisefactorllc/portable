@@ -10,9 +10,9 @@
     "test:runtime": "node --test --test-concurrency=1 --test-reporter=./scripts/strict-reporter.mjs test-workspace.mjs test-mcp-config.mjs test-runtime.mjs"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.22.0",
+    "@anthropic-ai/sdk": "^1.25.0",
     "@modelcontextprotocol/sdk": "^1.32.3",
-    "openai": "^7.77.0"
+    "openai": "^7.82.1"
   },
   "devDependencies": {
     "archiver": "^8.0.0",
